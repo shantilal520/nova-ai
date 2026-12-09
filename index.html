@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <title>NOVA AI - Your AI Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">✦</div>
+      <span>NOVA <b>AI</b></span>
+      <button class="close-sidebar" id="closeSidebar">×</button>
+    </div>
+
+    <button class="new-chat" id="newChat">
+      <span>＋</span> New Chat
+    </button>
+
+    <div class="history-heading">YOUR CONVERSATIONS</div>
+    <div class="history-list" id="historyList"></div>
+
+    <div class="sidebar-bottom">
+      <button id="themeToggle" class="side-action">
+        <span>◐</span> Switch Theme
+      </button>
+      <div class="profile">
+        <div class="avatar">N</div>
+        <div>
+          <b>NOVA AI</b>
+          <small>Gemini Powered</small>
+        </div>
+        <span class="online-dot"></span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn">☰</button>
+      <div class="model-label">
+        <span class="status-dot"></span>
+        NOVA Intelligence
+        <span class="model-tag">GEMINI</span>
+      </div>
+      <button id="topTheme" class="icon-btn">☼</button>
+    </header>
+
+    <section class="chat-area" id="chatArea">
+
+      <div class="welcome" id="welcome">
+        <div class="welcome-orb">
+          <div class="orb-inner">✦</div>
+        </div>
+
+        <div class="welcome-label">WELCOME TO NOVA AI</div>
+
+        <h1>Imagine More.<br><span>Create Anything.</span></h1>
+
+        <p>Your intelligent companion for ideas, creativity,<br>
+        knowledge and everything in between.</p>
+
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Explain artificial intelligence in simple words.">
+            <span>✧</span>
+            <b>Explore AI</b>
+            <small>Understand the future of technology</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Give me 5 creative startup ideas.">
+            <span>◈</span>
+            <b>Creative Ideas</b>
+            <small>Discover something extraordinary</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Write a professional website using HTML CSS and JavaScript.">
+            <span>⌘</span>
+            <b>Write Code</b>
+            <small>Build something amazing</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Teach me something interesting today.">
+            <span>◎</span>
+            <b>Learn Something</b>
+            <small>Expand your knowledge</small>
+          </button>
+        </div>
+      </div>
+
+      <div class="messages" id="messages"></div>
+    </section>
+
+    <footer class="composer-area">
+      <div class="image-preview" id="imagePreview"></div>
+
+      <div class="composer">
+        <input type="file" id="imageInput" accept="image/png,image/jpeg,image/webp" hidden>
+
+        <button class="tool-btn" id="uploadBtn" title="Upload image">＋</button>
+
+        <textarea id="messageInput" rows="1"
+          placeholder="Ask NOVA anything..."></textarea>
+
+        <button class="tool-btn voice-btn" id="voiceBtn" title="Voice input">🎙</button>
+        <button class="send-btn" id="sendBtn" title="Send message">↑</button>
+      </div>
+
+      <div class="composer-note">
+        <span>✦</span> Powered by Google Gemini
+        <span class="note-right">AI can make mistakes. Verify important information.</span>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
